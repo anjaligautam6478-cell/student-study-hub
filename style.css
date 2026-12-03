@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #142b55, #2878bd);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 8px;
+}
+
+/* Navigation */
+nav {
+    background-color: #173b65;
+    padding: 16px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+/* Sections */
+section {
+    padding: 60px 25px;
+    text-align: center;
+}
+
+section h2 {
+    color: #173b65;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Home */
+.hero {
+    background: linear-gradient(135deg, #dcecff, #f5f9ff);
+    padding: 90px 20px;
+}
+
+.hero h2 {
+    font-size: 34px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #2465a5;
+    color: white;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 25px;
+    margin-top: 25px;
+}
+
+.btn:hover {
+    background-color: #173b65;
+}
+
+/* Search */
+#search {
+    width: 80%;
+    max-width: 450px;
+    padding: 13px;
+    border: 1px solid #bbb;
+    border-radius: 25px;
+    margin: 15px 0 30px;
+    font-size: 15px;
+}
+
+/* Subject Cards */
+.subject-container,
+.tips-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    width: 250px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+    color: #2465a5;
+    margin-bottom: 12px;
+}
+
+/* Footer */
+footer {
+    background-color: #142b55;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Mobile Design */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    #search {
+        width: 95%;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+}

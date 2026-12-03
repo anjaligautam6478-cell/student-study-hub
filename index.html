@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Study Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>📚 Student Study Hub</h1>
+    <p>Your Learning Companion</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#subjects">Subjects</a>
+    <a href="#tips">Study Tips</a>
+    <a href="#materials">Study Materials</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home" class="hero">
+    <h2>Welcome to Student Study Hub!</h2>
+    <p>Learn Smart, Study Better and Achieve More.</p>
+    <a href="#subjects" class="btn">Explore Subjects</a>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        Student Study Hub is an educational platform
+        designed to help students access learning
+        resources, explore subjects and prepare for exams.
+        Our goal is to make learning simple and effective.
+    </p>
+</section>
+
+<section id="subjects">
+    <h2>Explore Our Subjects</h2>
+
+    <input type="text" id="search"
+    placeholder="Search your subject..."
+    onkeyup="searchSubjects()">
+
+    <div class="subject-container">
+
+        <div class="card">
+            <h3>📐 Mathematics</h3>
+            <p>Learn formulas and solve problems.</p>
+        </div>
+
+        <div class="card">
+            <h3>💻 Computer Science</h3>
+            <p>Explore programming and technology.</p>
+        </div>
+
+        <div class="card">
+            <h3>⚛️ Physics</h3>
+            <p>Understand scientific concepts.</p>
+        </div>
+
+        <div class="card">
+            <h3>🧪 Chemistry</h3>
+            <p>Explore chemical reactions and concepts.</p>
+        </div>
+
+        <div class="card">
+            <h3>📖 English</h3>
+            <p>Improve grammar and communication.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌍 Environmental Studies</h3>
+            <p>Learn about nature and sustainability.</p>
+        </div>
+
+    </div>
+</section>
+<section id="materials">
+    <h2>Study Materials</h2>
+    <p>Download notes and prepare for your exams.</p>
+
+    <div class="subject-container">
+
+        <div class="card">
+            <h3>Mathematics</h3>
+            <p>Basic Mathematics Notes</p>
+            <a href="notes/mathematics_notes.pdf" download>Download PDF</a>
+        </div>
+
+        <div class="card">
+            <h3>Computer Science</h3>
+            <p>Computer Science Notes</p>
+            <a href="notes/computer_science_notes.pdf" download>Download PDF</a>
+        </div>
+
+        <div class="card">
+            <h3>Physics</h3>
+            <p>Basic Physics Notes</p>
+            <a href="notes/physics_notes.pdf" download>Download PDF</a>
+        </div>
+
+        <div class="card">
+            <h3>Chemistry</h3>
+            <p>Basic Chemistry Notes</p>
+            <a href="notes/chemistry_notes.pdf" download>Download PDF</a>
+        </div>
+
+    </div>
+</section>
+<section id="tips">
+    <h2>Study Tips</h2>
+    <div class="tips-container">
+        <div class="card">Make a daily study timetable.</div>
+        <div class="card">Take short breaks while studying.</div>
+        <div class="card">Revise your notes regularly.</div>
+        <div class="card">Practice questions every day.</div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Have questions? We would love to hear from you!</p>
+    <p>Email: studentstudyhub@example.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Student Study Hub</p>
+    <p>Designed for Students, Built for Learning.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
